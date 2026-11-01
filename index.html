@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>隐私政策 · HWCD 穿戴应用系列</title>
+<style>
+:root{--fg:#1a1a1a;--mut:#666;--line:#e6e6e6;--acc:#c7000b;--bg:#fff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);
+ font:16px/1.75 -apple-system,"Segoe UI","Microsoft YaHei","PingFang SC",Roboto,sans-serif}
+.wrap{max-width:760px;margin:0 auto;padding:48px 24px 96px}
+a{color:var(--acc);text-decoration:none}
+a:hover{text-decoration:underline}
+h1{font-size:30px;line-height:1.35;margin:0 0 8px}
+h2{font-size:20px;margin:44px 0 12px;padding-top:20px;border-top:1px solid var(--line)}
+p{margin:12px 0}
+.meta{color:var(--mut);font-size:14px;margin-bottom:32px}
+.card{border:1px solid var(--line);border-radius:10px;padding:20px 22px;margin:14px 0}
+.card h3{margin:0 0 4px;font-size:18px}
+.card p{margin:0;color:var(--mut);font-size:15px}
+.card code{display:block;margin-top:8px;font:13px/1.6 ui-monospace,Consolas,monospace;color:var(--mut)}
+ul{margin:12px 0;padding-left:22px}
+li{margin:6px 0}
+table{width:100%;border-collapse:collapse;margin:16px 0;font-size:15px}
+th,td{border:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top}
+th{background:#fafafa;font-weight:600}
+code.inl{font:14px/1.5 ui-monospace,Consolas,monospace;background:#f6f6f6;padding:1px 5px;border-radius:4px}
+.tip{background:#fff8f0;border-left:3px solid #e8a33d;padding:14px 18px;margin:18px 0;font-size:15px}
+.foot{margin-top:56px;padding-top:20px;border-top:1px solid var(--line);color:var(--mut);font-size:14px}
+.back{font-size:14px;margin-bottom:28px;display:inline-block}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="index.html">&larr; 返回全部应用</a>
+
+<h1>HWCD 穿戴应用系列 · 隐私政策</h1>
+<p class="meta">开发者：赵赫阳 ｜ 更新日期：2026年11月1日</p>
+<p>以下应用均为 HarmonyOS NEXT 穿戴设备（智能手表）应用。每个应用有各自独立的隐私政策页面，
+点击应用名称查看。它们的共同点是：不联网、不收集个人信息、数据只留在你自己的手表上。</p>
+<div class="card"><h3><a href="medication.html">用药管家 隐私政策</a></h3><p>在穿戴设备上管理药品计划、服药提醒与用药记录。</p><code>com.hwcd.medication</code></div>
+<div class="card"><h3><a href="babydiary.html">宝宝日记 隐私政策</a></h3><p>在穿戴设备上快速记录婴儿喂养、睡眠与日常护理事件。</p><code>com.hwcd.babydiary</code></div>
+<div class="card"><h3><a href="ledger.html">随手记账 隐私政策</a></h3><p>在穿戴设备上随手记录收支流水并查看预算完成情况。</p><code>com.hwcd.ledger</code></div>
+<div class="card"><h3><a href="focus.html">专注时刻 隐私政策</a></h3><p>在穿戴设备上进行专注计时，并留存历史专注记录。</p><code>com.hwcd.focus</code></div>
+<div class="card"><h3><a href="wordbit.html">腕上单词 隐私政策</a></h3><p>在穿戴设备上进行单词学习与进度复习。</p><code>com.hwcd.wordbit</code></div>
+
+<h2>共同承诺</h2>
+<ul>
+<li>应用内不含任何网络请求代码，未申请 <code class="inl">ohos.permission.INTERNET</code> 权限。</li>
+<li>不接入广告、统计、崩溃上报、推送等任何第三方 SDK。</li>
+<li>唯一申请的系统权限是 <code class="inl">ohos.permission.VIBRATE</code>，仅用于提醒振动。</li>
+<li>不申请账号、设备标识、位置、麦克风、摄像头、通讯录、相册、健康等权限，也不读取这类信息。</li>
+<li>所有记录数据存放在应用本机私有沙箱内，卸载应用即全部删除。</li>
+</ul>
+<div class="foot">本页面为 赵赫阳 为其发布的 HarmonyOS 穿戴应用提供的隐私政策说明，用于应用商店上架信息填写。</div>
+</div>
+</body>
+</html>
